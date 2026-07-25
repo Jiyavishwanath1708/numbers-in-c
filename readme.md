@@ -17,8 +17,7 @@ A collection of beginner-friendly C programs based on number concepts and mathem
 |  08 | Sum of N Natural Numbers | The sum of the first n natural numbers.                                                                  | n = 5 → 15          | **Input:** 5 → **Output:** Sum of first 5 natural numbers = 15 |
 |  09 | Strong Number            | A number equal to the sum of the factorials of its digits.                                               | 145                 | **Input:** 145 → **Output:** 145 is a Strong Number.           |
 |  10 | Perfect Number           | A number equal to the sum of its proper divisors.                                                        | 28                  | **Input:** 28 → **Output:** 28 is a Perfect Number.            |
-|  11 | Happy Number             | A number that eventually becomes 1 by repeatedly replacing it with the sum of the squares of its digits. | 19                  | **Input:** 19 → **Output:** 19 is a Happy Number.              |
-                                                                                           | 
+|  11 | Happy Number             | A number that eventually becomes 1 by repeatedly replacing it with the sum of the squares of its digits. | 19                  | **Input:** 19 → **Output:** 19 is a Happy Number.                                             | 
 
 ## 🛠️ Requirements
 
